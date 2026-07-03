@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\bin\Debug\JP-EJER4.exe.config
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\bin\Debug\JP-EJER4.exe
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\bin\Debug\JP-EJER4.pdb
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\obj\Debug\JP-EJER4.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\obj\Debug\JP-EJER4.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\obj\Debug\JP-EJER4.exe
+C:\Users\UPN\Desktop\ivv\JP-EJER4\JP-EJER4\obj\Debug\JP-EJER4.pdb
